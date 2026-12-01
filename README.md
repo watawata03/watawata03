@@ -1,5 +1,4 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Domine&weight=900&size=30&duration=4000&pause=1000&width=435&lines=Hello+there!!%F0%9F%91%8B)](https://git.io/typing-svg)
-
 I'm a software engineer and university student currently studying 3D computer graphics (3DCG) and game development.
 I'm passionate about combining technology and creativity through software engineering, game development, and 3D graphics.
 ## Technical Skills
