@@ -4,9 +4,13 @@ I'm a software engineer and university student currently studying 3D computer gr
 
 I'm passionate about combining technology and creativity through software engineering, game development, and 3D graphics.
 
-## My Skills
+
+## Technical Skills
 
 ### Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=py,java,cs,swift,dart)
+
 - Python — 4 years
 - Java — 2 years
 - C# — 1 year
@@ -14,26 +18,42 @@ I'm passionate about combining technology and creativity through software engine
 - Dart — 1 year
 
 ### Frameworks
+
+![Frameworks](https://skillicons.dev/icons?i=django,flutter,fastapi)
+
 - Django — 2 years
 - Flutter — 1 year
-- FastAPI — 2 month
+- FastAPI — 2 months
 
 ### Databases
+
+![Databases](https://skillicons.dev/icons?i=postgres)
+
 - PostgreSQL
 
 ### Infrastructure, Cloud & DevOps
+
+![Infrastructure](https://skillicons.dev/icons?i=aws,githubactions)
+
 - Server Setup & Configuration — 1 year
 - AWS — 1 year
 - GitHub Actions — 6 months
 
 ### Cybersecurity
+
 - Cybersecurity — 2 years
 
 ### 3D & Game Development
+
+![Game Development](https://skillicons.dev/icons?i=unity)
+
 - Unity — 7 months
 - Autodesk Maya — 7 months
 
 ### Design & Creative Tools
+
+![Design](https://skillicons.dev/icons?i=ps,ai,ae)
+
 - Adobe Photoshop — 2 years
-- Adobe Illustrator — 2 year
+- Adobe Illustrator — 2 years
 - Adobe After Effects — 5 months
