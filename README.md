@@ -54,7 +54,7 @@ I'm passionate about combining technology and creativity through software engine
 - Adobe Photoshop — 2 years
 - Adobe Illustrator — 2 years
 - Adobe After Effects — 5 months
-
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31idjtwwzyvvkidfxnprnso5lhdi&theme=light&count=1&width=1000&radius=40)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/watawata03/watawata03/output/github-snake-dark.svg" />
