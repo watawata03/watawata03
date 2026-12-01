@@ -1,4 +1,6 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto+Condensed&duration=2500&pause=1000&color=1576B1&background=42FF3E00&multiline=true&width=435&lines=%23%23+Hello+there!!+%F0%9F%91%8B;I'm+a+software+engineer+and+university+student+currently+studying+3D+computer+graphics+%283DCG%29+and+game+development.;I'm+passionate+about+combining+technology+and+creativity+through+software+engineering%2C+game+development%2C+and+3D+graphics.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto+Condensed&duration=2500&pause=1000&color=1576B1&background=42FF3E00&multiline=true&width=435&lines=%23%23+Hello+there!!+%F0%9F%91%8B)](https://git.io/typing-svg)
+I'm a software engineer and university student currently studying 3D computer graphics (3DCG) and game development.
+I'm passionate about combining technology and creativity through software engineering, game development, and 3D graphics.
 ## Technical Skills
 
 ### Programming Languages
